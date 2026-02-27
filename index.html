@@ -1,0 +1,480 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Windsor Proof | Basement Leak & Plumbing Help | Windsor, ON</title>
+  <meta name="description" content="Need a plumber? Leaky basement? Windsor Proof provides fast, clean help in Windsor, ON. Call for a free quote: (226) 782-0045." />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Windsor Proof home">
+        <div class="brand-mark" aria-hidden="true"></div>
+        <div class="brand-text">
+          <div class="brand-name">Windsor Proof</div>
+          <div class="brand-sub">Basement Leak & Plumbing Help • Windsor, ON</div>
+        </div>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navMenu">
+          <span class="nav-toggle-lines" aria-hidden="true"></span>
+          <span class="nav-toggle-label">Menu</span>
+        </button>
+
+        <div class="nav-menu" id="navMenu">
+          <a class="nav-link" href="#services">Services</a>
+          <a class="nav-link" href="#how">How it works</a>
+          <a class="nav-link" href="#reviews">Reviews</a>
+          <a class="nav-link" href="#faq">FAQ</a>
+          <a class="nav-link" href="#contact">Contact</a>
+        </div>
+      </nav>
+
+      <div class="header-cta">
+        <a class="btn btn-ghost" href="#contact">Free Quote</a>
+        <a class="btn btn-solid" href="tel:+12267820045">(226) 782-0045</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-bg" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <div class="pill">
+            <span class="dot"></span>
+            Need a plumber? Leaky basement? Call for a free quote.
+          </div>
+
+          <h1>Stop leaks fast. Protect your basement.</h1>
+
+          <p class="hero-sub">
+            Windsor Proof helps homeowners in <strong>Windsor, ON</strong> with basement leaks, sump issues, drain problems,
+            and plumbing repairs. Clear communication, clean workmanship, and quick response.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-solid btn-lg" href="tel:+12267820045">Call (226) 782-0045</a>
+            <a class="btn btn-ghost btn-lg" href="#contact">Get Free Quote</a>
+          </div>
+
+          <div class="trust-row">
+            <div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span><span>Free quote</span></div>
+            <div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span><span>Windsor, ON</span></div>
+            <div class="trust-item"><span class="trust-icon" aria-hidden="true">✓</span><span>Fast response</span></div>
+          </div>
+
+          <div class="channel-row">
+            <a class="chip-link" href="https://www.instagram.com/windsorproof/" target="_blank" rel="noopener">Instagram</a>
+            <a class="chip-link" id="waHero" href="#" target="_blank" rel="noopener">WhatsApp</a>
+            <a class="chip-link" id="msgHero" href="#" target="_blank" rel="noopener">Messenger</a>
+            <a class="chip-link" href="mailto:windsorproof@gmail.com">Email</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Quick quote form">
+          <div class="card">
+            <div class="card-head">
+              <div>
+                <div class="card-title">Free quote request</div>
+                <div class="card-sub">Short form. If it’s urgent, calling is fastest.</div>
+              </div>
+              <div class="badge">Quick Form</div>
+            </div>
+
+            <form id="leadForm" class="form" novalidate>
+              <div class="form-row">
+                <label class="label" for="name">Name</label>
+                <input class="input" id="name" name="name" type="text" autocomplete="name" required />
+                <div class="field-error" data-error-for="name"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="phone">Phone</label>
+                <input class="input" id="phone" name="phone" type="tel" autocomplete="tel" required />
+                <div class="field-error" data-error-for="phone"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="issue">What do you need help with?</label>
+                <select class="select" id="issue" name="issue" required>
+                  <option value="">Select one…</option>
+                  <option>Leaky Basement / Water Seepage</option>
+                  <option>Sump Pump Issue</option>
+                  <option>Drain Clog / Backup</option>
+                  <option>Plumbing Leak / Repair</option>
+                  <option>Other</option>
+                </select>
+                <div class="field-error" data-error-for="issue"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="urgency">Urgency</label>
+                <select class="select" id="urgency" name="urgency" required>
+                  <option value="">Select one…</option>
+                  <option>Emergency today</option>
+                  <option>This week</option>
+                  <option>Not urgent</option>
+                </select>
+                <div class="field-error" data-error-for="urgency"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="message">Details (optional)</label>
+                <textarea class="textarea" id="message" name="message" rows="3" placeholder="Where is the leak? When did it start? Any photos?"></textarea>
+              </div>
+
+              <button class="btn btn-solid btn-block" type="submit">Request Free Quote</button>
+
+              <div class="fineprint">
+                If you have active flooding or a backup, call now for fastest help.
+              </div>
+
+              <div class="form-success" id="formSuccess" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Services</h2>
+            <p class="muted">Basement protection + plumbing essentials — handled properly.</p>
+          </div>
+          <a class="btn btn-ghost" href="#contact">Get Free Quote</a>
+        </div>
+
+        <div class="grid services-grid">
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🏠</div>
+            <h3>Leaky Basement Help</h3>
+            <p>Identify where water is getting in and recommend the right fix — not guesses.</p>
+            <a class="card-link" href="#contact">Request quote →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">💧</div>
+            <h3>Sump Pump Service</h3>
+            <p>Diagnose, repair, or replace sump pumps to protect basements during heavy water.</p>
+            <a class="card-link" href="#contact">Book service →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🧼</div>
+            <h3>Drain Clogs & Backups</h3>
+            <p>Clear slow drains and clogs. If it’s recurring, we’ll explain why.</p>
+            <a class="card-link" href="#contact">Get help →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🔧</div>
+            <h3>Plumbing Leaks & Repairs</h3>
+            <p>Leaks, toilets, sinks, shutoffs, and repairs — clean workmanship, clear options.</p>
+            <a class="card-link" href="#contact">Request quote →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">🚨</div>
+            <h3>Urgent Calls</h3>
+            <p>Active leak, seepage, or backup? Call for fast guidance and next steps.</p>
+            <a class="card-link" href="tel:+12267820045">Call now →</a>
+          </article>
+
+          <article class="service-card">
+            <div class="service-icon" aria-hidden="true">📍</div>
+            <h3>Windsor, ON</h3>
+            <p>Local service focused on Windsor. Quick communication and dependable support.</p>
+            <a class="card-link" href="#contact">Contact →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="how">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>How it works</h2>
+            <p class="muted">Quick, clear, and homeowner-friendly.</p>
+          </div>
+        </div>
+
+        <div class="grid steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3>Message or call</h3>
+            <p>Use the form, WhatsApp, Messenger, or call directly.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3>We assess + explain</h3>
+            <p>We ask the right questions, identify likely causes, and give clear options.</p>
+          </div>
+
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3>Fix + clean up</h3>
+            <p>Work is done properly and the area is left tidy.</p>
+          </div>
+        </div>
+
+        <div class="why">
+          <div class="why-card">
+            <h3>What you can expect</h3>
+            <ul class="checklist">
+              <li><span aria-hidden="true">✓</span> Clear communication — no confusing jargon</li>
+              <li><span aria-hidden="true">✓</span> Practical recommendations</li>
+              <li><span aria-hidden="true">✓</span> Clean workmanship</li>
+              <li><span aria-hidden="true">✓</span> Free quote</li>
+            </ul>
+          </div>
+
+          <div class="why-card highlight">
+            <div class="highlight-top">
+              <div class="badge">Fastest option</div>
+              <div class="muted">For urgent issues</div>
+            </div>
+            <h3>Call (226) 782-0045</h3>
+            <p class="muted">If you have active flooding or a backup, calling is the quickest way to get help.</p>
+            <a class="btn btn-solid btn-block" href="tel:+12267820045">Call Now</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>Reviews</h2>
+            <p class="muted">Replace these with real customer reviews.</p>
+          </div>
+          <div class="review-controls">
+            <button class="icon-btn" id="revPrev" aria-label="Previous review">←</button>
+            <button class="icon-btn" id="revNext" aria-label="Next review">→</button>
+          </div>
+        </div>
+
+        <div class="review-slider" aria-live="polite">
+          <div class="review-track" id="reviewTrack">
+            <article class="review-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Came fast, found the source of the leak, and explained the fix clearly. Clean work.”</p>
+              <div class="reviewer">— Customer Name, Windsor</div>
+            </article>
+
+            <article class="review-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Sump pump issue handled quickly. Great communication and no mess left behind.”</p>
+              <div class="reviewer">— Customer Name, Windsor</div>
+            </article>
+
+            <article class="review-card">
+              <div class="stars" aria-label="5 out of 5 stars">★★★★★</div>
+              <p>“Honest advice and fast repair. Didn’t try to upsell — just fixed the problem.”</p>
+              <div class="reviewer">— Customer Name, Windsor</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section alt" id="faq">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2>FAQ</h2>
+            <p class="muted">Common questions about leaks, basements, and plumbing.</p>
+          </div>
+        </div>
+
+        <div class="faq">
+          <details class="faq-item">
+            <summary>Is the quote really free?</summary>
+            <div class="faq-body">Yes — reach out and explain what’s happening. If it’s urgent, call for fastest help.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What should I do if my basement is actively leaking?</summary>
+            <div class="faq-body">Move valuables away from water, take photos, and call right away. If safe, you can turn off water to the home if it’s a plumbing leak.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>How do you find where water is coming in?</summary>
+            <div class="faq-body">We look at symptoms, patterns (rain vs plumbing), likely entry points, and confirm the most probable source before recommending a fix.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Do you fix sump pumps?</summary>
+            <div class="faq-body">Yes — we can troubleshoot, repair, or replace sump pumps depending on the issue and condition.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>Can a clogged drain cause basement water issues?</summary>
+            <div class="faq-body">It can — backups and slow drains can push water where it doesn’t belong. If there are multiple symptoms, call ASAP.</div>
+          </details>
+
+          <details class="faq-item">
+            <summary>What’s the best way to contact you?</summary>
+            <div class="faq-body">For urgent issues: call. Otherwise, WhatsApp, Messenger, email, or the quote form works.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-card">
+            <h2>Contact Windsor Proof</h2>
+            <p class="muted">Need a plumber? Leaky basement? Call for a free quote.</p>
+
+            <div class="contact-list">
+              <div class="contact-item">
+                <div class="contact-label">Phone</div>
+                <a class="contact-value" href="tel:+12267820045">(226) 782-0045</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">WhatsApp</div>
+                <a class="contact-value" id="waContact" href="#" target="_blank" rel="noopener">+1 226-782-0045</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">Messenger</div>
+                <a class="contact-value" id="msgContact" href="#" target="_blank" rel="noopener">Message us</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">Email</div>
+                <a class="contact-value" href="mailto:windsorproof@gmail.com">windsorproof@gmail.com</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">Instagram</div>
+                <a class="contact-value" href="https://www.instagram.com/windsorproof/" target="_blank" rel="noopener">@windsorproof</a>
+              </div>
+              <div class="contact-item">
+                <div class="contact-label">Location</div>
+                <div class="contact-value">Windsor, ON</div>
+              </div>
+            </div>
+
+            <div class="contact-cta">
+              <a class="btn btn-solid btn-lg" href="tel:+12267820045">Call Now</a>
+              <a class="btn btn-ghost btn-lg" id="waBtn" href="#" target="_blank" rel="noopener">WhatsApp</a>
+              <a class="btn btn-ghost btn-lg" id="msgBtn" href="#" target="_blank" rel="noopener">Messenger</a>
+            </div>
+
+            <div class="notice">
+              <div class="badge">Urgent?</div>
+              <div class="muted">Active leak or backup — calling is fastest.</div>
+            </div>
+          </div>
+
+          <div class="contact-card form-card">
+            <h3>Request a free quote</h3>
+            <p class="muted">Short form. No budget questions.</p>
+
+            <form id="contactForm" class="form" novalidate>
+              <div class="form-row">
+                <label class="label" for="cname">Name</label>
+                <input class="input" id="cname" name="name" type="text" autocomplete="name" required />
+                <div class="field-error" data-error-for="cname"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="cphone">Phone</label>
+                <input class="input" id="cphone" name="phone" type="tel" autocomplete="tel" required />
+                <div class="field-error" data-error-for="cphone"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="cissue">Issue</label>
+                <select class="select" id="cissue" name="issue" required>
+                  <option value="">Select one…</option>
+                  <option>Leaky Basement / Water Seepage</option>
+                  <option>Sump Pump Issue</option>
+                  <option>Drain Clog / Backup</option>
+                  <option>Plumbing Leak / Repair</option>
+                  <option>Other</option>
+                </select>
+                <div class="field-error" data-error-for="cissue"></div>
+              </div>
+
+              <div class="form-row">
+                <label class="label" for="cmsg">Details</label>
+                <textarea class="textarea" id="cmsg" name="message" rows="4" placeholder="Where is the leak? Rain related or constant? Any photos?"></textarea>
+              </div>
+
+              <button class="btn btn-solid btn-block" type="submit">Send Request</button>
+              <div class="form-success" id="contactSuccess" role="status" aria-live="polite"></div>
+            </form>
+
+            <div class="mini">
+              Prefer messaging? Use <a id="waInline" href="#" target="_blank" rel="noopener">WhatsApp</a> or <a id="msgInline" href="#" target="_blank" rel="noopener">Messenger</a>.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-left">
+        <div class="footer-brand">Windsor Proof</div>
+        <div class="muted">Basement Leak & Plumbing Help • Windsor, ON</div>
+      </div>
+
+      <div class="footer-right">
+        <a class="footer-link" href="#services">Services</a>
+        <a class="footer-link" href="#faq">FAQ</a>
+        <a class="footer-link" href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <div class="mobile-bar" role="region" aria-label="Quick actions">
+    <a class="m-btn m-call" href="tel:+12267820045">Call</a>
+    <a class="m-btn m-wa" id="waMobile" href="#" target="_blank" rel="noopener">WhatsApp</a>
+  </div>
+
+  <script type="application/ld+json">
+  {
+    "@context":"https://schema.org",
+    "@type":"LocalBusiness",
+    "name":"Windsor Proof",
+    "description":"Basement leak help and plumbing services in Windsor, ON. Call for a free quote.",
+    "areaServed":"Windsor, Ontario",
+    "telephone":"+1-226-782-0045",
+    "email":"windsorproof@gmail.com",
+    "url":"https://www.yourdomain.ca",
+    "address":{
+      "@type":"PostalAddress",
+      "addressLocality":"Windsor",
+      "addressRegion":"ON",
+      "addressCountry":"CA"
+    },
+    "sameAs":[
+      "https://www.instagram.com/windsorproof/"
+    ]
+  }
+  </script>
+
+  <script src="script.js"></script>
+</body>
+</html>
